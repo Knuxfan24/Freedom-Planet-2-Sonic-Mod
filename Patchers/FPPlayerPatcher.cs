@@ -289,6 +289,7 @@ namespace FP2_Sonic_Mod.Patchers
                 player.displayMoveJump = "Drop Dash";
 
             // Start charging the Drop Dash if we've pressed Jump after a double jump or are holding down.
+            // TODO: This activates even in Ancestral Forge's cooled lava climbs and the Inversion Dynamo water bubbles.
             if (player.jumpAbilityFlag || player.input.down)
             {
                 player.displayMoveJump = "Drop Dash";
